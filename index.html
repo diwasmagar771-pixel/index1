@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himalayan Restaurant | Table Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <nav>
+        <h2>🏔️ Himalayan Restaurant</h2>
+        <span>Restaurant Management System</span>
+    </nav>
+
+    <div class="hero-content">
+        <h1>Welcome to Himalayan Restaurant</h1>
+        <p>Fresh Food • Beautiful Atmosphere • Great Hospitality</p>
+        <a href="#dashboard" class="hero-btn">Manage Tables</a>
+    </div>
+</header>
+
+<main class="container" id="dashboard">
+
+    <section class="intro">
+        <h2>Restaurant Dashboard</h2>
+        <p>Monitor your restaurant tables and seating availability.</p>
+    </section>
+
+    <section class="stats">
+        <div class="stat-card">
+            <h3>Total Tables</h3>
+            <p id="totalTables">0</p>
+        </div>
+
+        <div class="stat-card available-stat">
+            <h3>Available Tables</h3>
+            <p id="availableTables">0</p>
+        </div>
+
+        <div class="stat-card occupied-stat">
+            <h3>Occupied Tables</h3>
+            <p id="occupiedTables">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Seats</h3>
+            <p id="totalSeats">0</p>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <h2>Our Restaurant</h2>
+        <div class="photo-grid">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800"
+                 alt="Restaurant interior">
+
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800"
+                 alt="Restaurant dining">
+
+            <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=800"
+                 alt="Delicious restaurant food">
+        </div>
+    </section>
+
+    <section class="table-section">
+        <h2>Live Table Status</h2>
+
+        <div class="legend">
+            <span>🟢 Available</span>
+            <span>🔴 Occupied</span>
+        </div>
+
+        <div class="controls">
+            <input type="text" id="searchInput"
+                   placeholder="Search table number...">
+
+            <select id="filterStatus">
+                <option value="all">All Tables</option>
+                <option value="empty">Available</option>
+                <option value="occupied">Occupied</option>
+            </select>
+
+            <button onclick="resetTables()">Refresh Tables</button>
+        </div>
+
+        <p id="statusText">
+            Click any table to change its status.
+        </p>
+
+        <div id="tableGrid" class="grid"></div>
+    </section>
+
+</main>
+
+<footer>
+    <h3>🏔️ Himalayan Restaurant</h3>
+    <p>Thank you for choosing us!</p>
+    <p>©️ 2026 Himalayan Restaurant. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
